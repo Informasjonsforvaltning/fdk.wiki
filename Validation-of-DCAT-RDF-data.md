@@ -6,6 +6,6 @@ When a DCAT catalog file is read it is validated by the Harvester module. There 
 
 The validation rules are stored in the Harvester module:
 
-- resources/validation-rules/eu-rules
-- resources/validation-rules/no-rules
+- harvester/src/main/resources/validation-rules/eu-rules
+- harvester/src/main/resources/validation-rules/no-rules
 
