@@ -1,4 +1,7 @@
+* [[Home]]
 * [[Portal]]
 * [[Harvester]]
     * [[Google Sheet to DCAT Converter]]
+    * [[Gdoc import]]
+    * [[Validation of DCAT RDF data]]
 * [[Code]]
