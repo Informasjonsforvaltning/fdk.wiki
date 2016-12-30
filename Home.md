@@ -1,10 +1,10 @@
-# Welcome to the FDK wiki!
+# Welcome to the FDK wiki
 
-Under development
+<%= badge(12, :warning) %> <span class="badge badge-warning">12</span>
+> Still under development
 
 This site documents the Norwegian National Data Catalog System. The system consists of the following modules:
 - portal - for searching in the dataset descriptions
 - harvester - for collecting data catalogs 
 - analyser - for comparing and analysing various dataset descriptiongs
-- database - elasticsearch and fuseki
-- back-end services
+- repositories - elasticsearch and fuseki
