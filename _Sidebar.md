@@ -1,4 +1,4 @@
 * [[Portal]]
 * [[Harvester]]
-* * [[Google Sheet to DCAT Converter]]
+    * [[Google Sheet to DCAT Converter]]
 * [[Code]]
