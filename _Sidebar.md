@@ -4,4 +4,5 @@
     * [[Gdoc import]]
     * [[Validation of DCAT RDF data]]
     * [[Add New Codes]]
+    * [[Publisher hierarchy]]
 * [[Code]]
