@@ -1,3 +1,12 @@
+# Reading a file located in a jar file
+
+Use ClassPathResolver:
+
+Resource resource = new ClassPathResource(url);
+
+resource.getInputStream()
+
+
 # Reading multiple resources from a jar-file
 
 Do not use File. Use getResourceAsInputStream or use Spring Boot's **PathMatchingResourcePatternResolver**
