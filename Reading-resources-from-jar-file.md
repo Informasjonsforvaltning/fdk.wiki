@@ -2,9 +2,9 @@
 
 Use ClassPathResolver:
 
-Resource resource = new ClassPathResource(url);
+    Resource resource = new ClassPathResource(url);
 
-resource.getInputStream()
+    resource.getInputStream()
 
 
 # Reading multiple resources from a jar-file
