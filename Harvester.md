@@ -1,4 +1,4 @@
-The Harvester module reads DCAT Catalog files (RDF) and stores them in a repository which is further used by the [[Portal]]. 
+The Harvester module reads DCAT files (RDF) and stores them in a repository which is further used by the [[Data Catalog]]. 
 
 ## Admin
 Administrative module that allows users to register DCAT catalog-URLs which is harvested at regular intervals.
