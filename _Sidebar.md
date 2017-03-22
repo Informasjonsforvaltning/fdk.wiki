@@ -4,6 +4,8 @@
     * [[Validation of DCAT RDF data]]
     * [[Add New Codes]]
     * [[Publisher hierarchy]]
+* [[Registration]]
+* [[Analysis]]
 * [[Support]]
     * [[Gdoc import]]
     * [[Test admin]]
