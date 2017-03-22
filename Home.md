@@ -6,6 +6,7 @@ This site documents the Norwegian National Data Catalog System. The system consi
 - catalog - for searching the national registry of datasets managed by the public
 - harvester - for collecting data catalogs 
 - registration - for editing dataset descriptions
+- support - various support applications
 - analysis - comparing and analysing various dataset descriptions (not started)
 
 
