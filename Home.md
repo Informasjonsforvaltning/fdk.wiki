@@ -3,7 +3,7 @@
 > Still under development!
 
 This site documents the Norwegian National Data Catalog System. The system consists of the following modules:
-- catalog - for searching the national registry of datasets managed by the public
+- data-catalog - for searching the national registry of datasets managed by the public
 - harvester - for collecting data catalogs 
 - registration - for editing dataset descriptions
 - support - various support applications
