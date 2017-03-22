@@ -6,4 +6,5 @@
     * [[Publisher hierarchy]]
 * [[Support]]
     * [[Gdoc import]]
+    * [[Test admin]]
 * [[Code]]
