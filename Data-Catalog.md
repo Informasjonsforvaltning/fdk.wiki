@@ -25,4 +25,16 @@ The main resources are:
     /themes
     /codes
 
+## Repositories
+The data is stored both in fuseki (RDF-database) and elasticsearch (document database and search engine)
 
+### RDF-database (Fuseki)
+Stores a harvested DCAT file as a graph.
+
+### Elasticsearch
+Denormalizes the DCAT data model and stores the various elements in the following indexes:
+
+- /dcat/dataset,catalog,distribution for DCAT data
+- /themes/data-theme,xxx for thematic taxonomies
+- /codes/frequency,language, ... for various codelists
+ 
