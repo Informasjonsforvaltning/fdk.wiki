@@ -1,0 +1,1 @@
+The registration application allows users to registrer metadata about datasets in a browser. Users must log in to the application using Idporten. Then they will be authorised to create, delete and edit datasets for their Organisation.
