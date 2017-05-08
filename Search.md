@@ -1,6 +1,6 @@
-# Data Catalog
+# Search
 
-This application is a web application that allows users to search for dataset descriptions in the catalog. The webapp provides three pages:
+This application is a web application that allows users to search for dataset descriptions in the catalog repository. The application has the following comoponents:
 
 *  Starter search pages
     * with theme navigation
