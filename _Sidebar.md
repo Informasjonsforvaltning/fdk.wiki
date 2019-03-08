@@ -5,6 +5,5 @@
     * [[Add New Codes]]
     * [[Publisher hierarchy]]
 * [[Registration]]
-    * [[Gdoc import]]
     * [[Test admin]]
 * [[Code]]
